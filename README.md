@@ -52,7 +52,7 @@ project/
 
 1. Склонувати репозиторій
 
-    - git clone <repo-url>
+    - git clone [repo-url](https://github.com/RedNet45/MeAqua.git)
 
 2. Відкрити `index.html` у браузері
 
