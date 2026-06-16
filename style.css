@@ -18,6 +18,11 @@ body{
     justify-content: space-between;
     border-bottom:5px solid black;
     opacity:0.8;
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:100;
 }
 
 .nav{
@@ -38,7 +43,7 @@ body{
     font-size: 32px;
     text-decoration: none;
     color:black;
-    
+    display:inline-block;
 }
 .learn-more{
 background-color:#00A9BC ;
@@ -49,6 +54,12 @@ font-size: 32px;
  border: 5px solid black;
  border-radius: 30px;
  padding:21px 34px;
+ transition: transform 0.2s ease;
+}
+
+.learn-more:hover{
+    background-color: #ffffff;
+    transform: scale(1.08);
 }
 .info{
     display:flex;
@@ -78,6 +89,7 @@ padding:25px 37px 35px 39px;
 .about-header{
     text-align:center;
     font-size:37px;
+    text-shadow: 1px 1px 5px rgb(255, 255, 255);
 }
 
 .about-header img{
@@ -115,6 +127,16 @@ padding:25px 37px 35px 39px;
     padding:20px;
 }
 
+
+.price a{
+    display:inline-block;
+    text-decoration:  none;
+    font-size:40px;
+    color:blue;
+    margin-top: 150px;
+    margin-left: 150px;
+}
+
 .work{
    background-color: #d9d9d9;
     border:8px solid black;
@@ -123,10 +145,31 @@ padding:25px 37px 35px 39px;
     display: flex;
     align-items: center;
     justify-content: center;
+     margin:100px 600px 0 600px;
 }
 
 .work p{
-    display: inline-block;
+    /* display: inline-block; */
+    /* margin:100px 30px 0 30px; */
+}
+
+.tablet{
+    display:block;
+    margin:40px auto 0;
 }
 
 
+.more{
+    display:block;
+    margin:40px auto 0;
+}
+
+main{
+    padding-top:200px;
+}
+
+
+.nav a:hover {
+  background-color: #00a9bc;
+  color: white;
+}
